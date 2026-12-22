@@ -90,6 +90,7 @@ document.querySelector('#try-again').addEventListener('click', () => {
 });
 
 document.querySelector('#claim-button').addEventListener('click', () => {
+  if (window.fbq) window.fbq('track', 'CompleteRegistration');
   window.location.assign(claimURL);
 });
 
